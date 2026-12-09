@@ -1,20 +1,20 @@
 {
-  "name": "nbsphinx",
-  "package": "nbsphinx",
-  "version": "1.0.0",
-  "title": "مكتبة nbsphinx — مكتبة nbsphinx للغة APL للغة APL",
-  "description": "مكتبة nbsphinx للغة APL. كلمات عربية للغة APL تلف حزمة nbsphinx.",
-  "entry": "nbsphinx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nbsphinx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nbsphinx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nbsphinx"
+ "name": "nbsphinx",
+ "package": "nbsphinx",
+ "version": "1.0.0",
+ "title": "مكتبة nbsphinx للغة APL",
+ "description": "مكتبة nbsphinx للغة APL. كلمات عربية للغة APL تلف حزمة nbsphinx.",
+ "entry": "nbsphinx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nbsphinx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nbsphinx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nbsphinx"
 }
