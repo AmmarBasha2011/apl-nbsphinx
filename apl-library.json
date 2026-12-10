@@ -3,7 +3,7 @@
  "package": "nbsphinx",
  "version": "1.0.0",
  "title": "مكتبة nbsphinx للغة APL",
- "description": "مكتبة nbsphinx للغة APL. كلمات عربية للغة APL تلف حزمة nbsphinx.",
+ "description": "إدراج دفاتر Jupyter في وثائق Sphinx بأسماء عربية: التسميات والمقاطع.",
  "entry": "nbsphinx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
